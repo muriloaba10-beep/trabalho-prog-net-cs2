@@ -1,0 +1,158 @@
+[
+{
+  "model": "armas.time",
+  "pk": 1,
+  "fields": {
+    "nome": "Vitality",
+    "ano": 2023,
+    "jogadores": "ZywOo, apEX, Spinx",
+    "conquista": "Time do Ano pela HLTV",
+    "fonte": "https://www.hltv.org/news/37941/top-10-teams-of-2023",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 2,
+  "fields": {
+    "nome": "NAVI",
+    "ano": 2024,
+    "jogadores": "b1t, jL, Aleksib",
+    "conquista": "Time do Ano pela HLTV",
+    "fonte": "https://www.hltv.org/news/40740/navi-named-team-of-the-year",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 3,
+  "fields": {
+    "nome": "Vitality",
+    "ano": 2025,
+    "jogadores": "ZywOo, apEX, ropz",
+    "conquista": "Time do Ano pela HLTV",
+    "fonte": "https://www.hltv.org/news/43615/the-top-10-teams-of-2025",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 4,
+  "fields": {
+    "nome": "Ninjas in Pyjamas",
+    "ano": 2013,
+    "jogadores": "GeT_RiGhT, f0rest, Xizt",
+    "conquista": "Destaque histórico: domínio no início do CS:GO e sequência de 87 vitórias em mapas presenciais",
+    "fonte": "https://www.hltv.org/news/11966/top-20-players-of-2013-get-right-1",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 5,
+  "fields": {
+    "nome": "fnatic",
+    "ano": 2014,
+    "jogadores": "JW, flusha, KRIMZ",
+    "conquista": "Líder do ranking da HLTV ao final de 2014",
+    "fonte": "https://www.hltv.org/news/34391/csgo10-global-offensive-starts-to-boom-in-first-multi-major-year-2014",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 6,
+  "fields": {
+    "nome": "fnatic",
+    "ano": 2015,
+    "jogadores": "olofmeister, flusha, JW",
+    "conquista": "Destaque em 2015, com títulos nos Majors de Katowice e Cologne",
+    "fonte": "https://www.hltv.org/news/33022/what-is-an-era-and-do-navi-have-one",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 7,
+  "fields": {
+    "nome": "Luminosity / SK Gaming",
+    "ano": 2016,
+    "jogadores": "FalleN, coldzera, fer",
+    "conquista": "Base brasileira campeã dos Majors de Columbus e Cologne",
+    "fonte": "https://www.hltv.org/news/33022/what-is-an-era-and-do-navi-have-one",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 8,
+  "fields": {
+    "nome": "SK Gaming",
+    "ano": 2017,
+    "jogadores": "FalleN, coldzera, fer",
+    "conquista": "Destaque no cenário mundial em 2017",
+    "fonte": "https://www.hltv.org/news/33022/what-is-an-era-and-do-navi-have-one",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 9,
+  "fields": {
+    "nome": "Astralis",
+    "ano": 2018,
+    "jogadores": "device, dupreeh, Xyp9x, gla1ve, Magisk",
+    "conquista": "Melhor equipe do ano na retrospectiva da HLTV",
+    "fonte": "https://www.hltv.org/news/25740/top-10-teams-of-2018",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 10,
+  "fields": {
+    "nome": "Astralis",
+    "ano": 2019,
+    "jogadores": "device, dupreeh, Xyp9x, gla1ve, Magisk",
+    "conquista": "Melhor equipe do ano na retrospectiva da HLTV",
+    "fonte": "https://www.hltv.org/news/28738/top-10-teams-of-2019",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 11,
+  "fields": {
+    "nome": "Astralis",
+    "ano": 2020,
+    "jogadores": "device, dupreeh, Xyp9x, gla1ve, Magisk",
+    "conquista": "Melhor equipe do ano na retrospectiva da HLTV",
+    "fonte": "https://www.hltv.org/news/30896/top-10-teams-of-2020",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 12,
+  "fields": {
+    "nome": "NAVI",
+    "ano": 2021,
+    "jogadores": "s1mple, electronic, b1t, Boombl4, Perfecto",
+    "conquista": "Melhor equipe do ano na retrospectiva da HLTV",
+    "fonte": "https://www.hltv.org/news/33041/top-10-teams-of-2021",
+    "favorito": false
+  }
+},
+{
+  "model": "armas.time",
+  "pk": 13,
+  "fields": {
+    "nome": "FaZe Clan",
+    "ano": 2022,
+    "jogadores": "karrigan, rain, ropz, broky, Twistzz",
+    "conquista": "Time do Ano pela HLTV",
+    "fonte": "https://www.hltv.org/news/35376/top-10-teams-of-2022",
+    "favorito": false
+  }
+}
+]
